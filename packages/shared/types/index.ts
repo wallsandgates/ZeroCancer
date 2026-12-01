@@ -1352,3 +1352,42 @@ export type TGetCenterAvailabilityResponse = TDataResponse<TCenterAvailability>;
 export type TUpdateCenterAvailabilityResponse =
   TDataResponse<TCenterAvailability>;
 
+
+// ========================================
+// DONOR WALL
+// ========================================
+
+/** A donor who chose to appear on the homepage donor wall. */
+export type TDonorWallEntry = {
+  id: string;
+  name: string;
+  donorType: string;
+  bio: string | null;
+  logoUrl: string | null;
+  location: string | null;
+  website: string | null;
+  memberSince: string;
+  totalDonated: number;
+  peopleHelped: number;
+  screeningsCompleted: number;
+  campaignsFunded: number;
+  /** Screening services their campaigns paid for, most funded first. */
+  supportedServices: string[];
+  /** States their campaigns targeted. */
+  regions: string[];
+};
+
+export type TDonorWallResponse = TDataResponse<{ donors: TDonorWallEntry[] }>;
+export type TDonorWallEntryResponse = TDataResponse<{ donor: TDonorWallEntry }>;
+
+/** The signed-in donor's own wall settings plus a preview of their entry. */
+export type TMyDonorWallProfileResponse = TDataResponse<{
+  showOnWall: boolean;
+  publicName: string | null;
+  donorType: string | null;
+  publicBio: string | null;
+  publicLogoUrl: string | null;
+  publicLocation: string | null;
+  publicWebsite: string | null;
+  preview: TDonorWallEntry;
+}>;

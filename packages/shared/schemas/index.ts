@@ -20,3 +20,4 @@ export * from "./event.schema";
 export * from "./waiting-list.schema";
 export * from "./boarding.schema";
 export * from "./availability.schema";
+export * from "./donor-wall.schema";

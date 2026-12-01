@@ -4,3 +4,4 @@ export * from "./utils";
 export * from "./constants/kit-products";
 export * from "./constants/staff-roles";
 export * from "./constants/service-pricing";
+export * from "./constants/donor-types";

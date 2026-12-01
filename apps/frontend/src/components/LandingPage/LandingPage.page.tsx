@@ -3,6 +3,7 @@ import Education from './Education'
 import Faq from './Faq'
 import Fight from './Fight'
 import CommunityEvents from './CommunityEvents'
+import DonorWall from './DonorWall'
 import Find from './Find'
 import Footer from './Footer'
 import Hero from './Hero'
@@ -23,6 +24,7 @@ function LandingPage() {
       <Fight />
       <Find />
       <CommunityEvents />
+      <DonorWall />
       <How />
       <AnonymousDonate />
       <Faq />
